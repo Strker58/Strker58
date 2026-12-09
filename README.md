@@ -71,13 +71,4 @@ I'm a data analyst with **3 years at Cognizant** working with supply chain, ware
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Strker58&show_icons=true&hide_border=true&count_private=true" alt="Kevin's GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Strker58&layout=compact&hide_border=true" alt="Top languages"/>
-</p>
-
----
-
 <p align="center"><i>Open to Data Analyst opportunities. Let's connect!</i></p>
