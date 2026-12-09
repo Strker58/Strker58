@@ -72,17 +72,6 @@ I'm a data analyst with **3 years at Cognizant** working with supply chain, ware
 
 ---
 
-## 💼 Experience
-
-**SAP WM Consultant (Supply Chain & Logistics Data), Cognizant** · *2022 – Present*
-
-- Cleaned and validated large SAP upload datasets, fixing duplicates and formatting errors at the source to protect downstream data integrity
-- Built and tracked KPIs for warehouse and logistics operations, used root cause analysis to find recurring incident patterns, and presented the insights to clients (average satisfaction **4.7/5**)
-- Proposed automation that cut manual data entry and improved reporting accuracy
-- Ran System Integration Testing across WM, Procurement and HCM, and documented the test cases and user manuals
-
----
-
 ## 📊 GitHub Stats
 
 <p align="center">
