@@ -83,12 +83,6 @@ I'm a data analyst with **3 years at Cognizant** working with supply chain, ware
 
 ---
 
-## 🎓 Education
-
-**B.Tech, Vellore Institute of Technology, Chennai** · 2018 – 2022
-
----
-
 ## 📊 GitHub Stats
 
 <p align="center">
