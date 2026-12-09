@@ -7,9 +7,6 @@
 **Backend:** Node.js, Django  
 **Databases:** MySQL, PostgreSQL  
 **Tools:** Git, Docker, VS Code
-### 📊 GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=john-doe&show_icons=true&theme=tokyonight)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=john-doe&layout=compact)
 ### 🔗 Connect With Me
 - LinkedIn: [https://linkedin.com/in/johndoe](https://www.linkedin.com/in/kevin-ajith-5a4732169/)
 
